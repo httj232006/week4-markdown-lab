@@ -6,3 +6,6 @@
 
 - dsdsa
 - adsfda
+
+## partner contribution 
+- hey my name is joel reji i am so cool when im not a tool
